@@ -63,7 +63,6 @@ body {
     justify-content: flex-end;
     margin-bottom: 2rem;
     display: flex;
-    justify-content: flex-end;
     align-items: center;
     .logo{
         font-weight: 600;
@@ -152,17 +151,27 @@ body {
 }
 
 main {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem 1rem;
-    align-content: start;
-    padding: 16px;
+    padding: 1em;
 }
 
-main .statistic-card{
+main h2{
+    font-size: 1.5rem;
+    padding: 1em;
+}
+
+main .statistic-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem 1.5rem;
+    align-content: start;
+    padding: 1em;
+}
+
+main .statistic-container .statistic-card{
     display: flex;
     flex-direction: column;
     padding: 8px;
     border-radius: 8px;
-    border: 1px solid grey;
+    border: 1px solid var(--line-clr);
+    box-shadow: 1px 1px 2px 2px var(--hover-clr);
 }

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
-    <title>Dashboard Overview</title>
+    <title>CSS Grid</title>
 </head>
 
 <body>
@@ -70,59 +70,63 @@
 
     </nav>
     <main>
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#group"></use>
-            </svg>
-            <span class="title">total customers</span>
-            <span class="amount">846</span>
-            <span class="percent">5.4%+</span>
-        </div>
+        <h2>Dashboard Overview</h2>
+        <section class="statistic-container">
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#group"></use>
+                </svg>
+                <span class="title">total customers</span>
+                <span class="amount">846</span>
+                <span class="percent">+5.4%</span>
+            </div>
 
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#shopping-cart"></use>
-            </svg>
-            <span class="title">total orders</span>
-            <span class="amount">1280</span>
-            <span class="percent">8.2%+</span>
-        </div>
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#shopping-cart"></use>
+                </svg>
+                <span class="title">total orders</span>
+                <span class="amount">1280</span>
+                <span class="percent">+8.2%</span>
+            </div>
 
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#wallet"></use>
-            </svg>
-            <span class="title">total revenue</span>
-            <span class="amount">$24500</span>
-            <span class="percent">12.5$+</span>
-        </div>
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#check-circle"></use>
-            </svg>
-            <span class="title">completed orders</span>
-            <span class="amount">1238</span>
-            <span class="percent">10.2%+</span>
-        </div>
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#schedule"></use>
-            </svg>
-            <span class="title">pendind orders</span>
-            <span class="amount">42</span>
-            <span class="percent">Awaiting</span>
-        </div>
-        <div class="statistic-card">
-            <svg class="icon">
-                <use href="icons.svg#deployed-code"></use>
-            </svg>
-            <span class="title">total products</span>
-            <span class="amount">320</span>
-            <span class="percent">4.1$+</span>
-        </div>
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#wallet"></use>
+                </svg>
+                <span class="title">total revenue</span>
+                <span class="amount">$24500</span>
+                <span class="percent">+12.5%</span>
+            </div>
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#check-circle"></use>
+                </svg>
+                <span class="title">completed orders</span>
+                <span class="amount">1238</span>
+                <span class="percent">+10.2%</span>
+            </div>
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#schedule"></use>
+                </svg>
+                <span class="title">pending orders</span>
+                <span class="amount">42</span>
+                <span class="percent">Awaiting</span>
+            </div>
+            <div class="statistic-card">
+                <svg class="icon">
+                    <use href="icons.svg#deployed-code"></use>
+                </svg>
+                <span class="title">total products</span>
+                <span class="amount">320</span>
+                <span class="percent">+4.1%</span>
+            </div>
+        </section>
+
     </main>
 
-    <script src="app.js" ></script>
+    <script src="app.js"></script>
 </body>
 
 </html>
