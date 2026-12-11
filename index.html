@@ -1,14 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">;
-    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <title>Dashboard Overview</title>
 </head>
-<body>
-    
 
-    <script src="./main.js" type="module"></script>
+<body>
+    <nav id="sidebar">
+        <ul>
+            <li>
+                <span class="logo">css grid</span>
+                <button onclick="toggleSidebar()" id="toggle-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#double-arrow-left"></use>
+                    </svg>
+                </button>
+            </li>
+            <li class="active">
+                <a href="#">
+                    <svg class="icon">
+                        <use href="icons.svg#dashboard"></use>
+                    </svg>
+                    <span>Dashboard</span>
+
+                </a>
+            </li>
+            <li>
+                <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#create-new-folder"></use>
+                    </svg>
+                    <span>Create</span>
+                    <svg class="icon">
+                        <use href="icons.svg#arrow-down"></use>
+                    </svg>
+                </button>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">Folder</a></li>
+                        <li><a href="#">Document</a></li>
+                        <li><a href="#">Project</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#checklist"></use>
+                    </svg>
+                    <span>Todo-list</span>
+                    <svg class="icon">
+                        <use href="icons.svg#arrow-down"></use>
+                    </svg>
+                </button>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">Work</a></li>
+                        <li><a href="#">Private</a></li>
+                        <li><a href="#">Coding</a></li>
+                        <li><a href="#">Gardening</a></li>
+                        <li><a href="#">School</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+
+    </nav>
+    <main>
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#group"></use>
+            </svg>
+            <span class="title">total customers</span>
+            <span class="amount">846</span>
+            <span class="percent">5.4%+</span>
+        </div>
+
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#shopping-cart"></use>
+            </svg>
+            <span class="title">total orders</span>
+            <span class="amount">1280</span>
+            <span class="percent">8.2%+</span>
+        </div>
+
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#wallet"></use>
+            </svg>
+            <span class="title">total revenue</span>
+            <span class="amount">$24500</span>
+            <span class="percent">12.5$+</span>
+        </div>
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#check-circle"></use>
+            </svg>
+            <span class="title">completed orders</span>
+            <span class="amount">1238</span>
+            <span class="percent">10.2%+</span>
+        </div>
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#schedule"></use>
+            </svg>
+            <span class="title">pendind orders</span>
+            <span class="amount">42</span>
+            <span class="percent">Awaiting</span>
+        </div>
+        <div class="statistic-card">
+            <svg class="icon">
+                <use href="icons.svg#deployed-code"></use>
+            </svg>
+            <span class="title">total products</span>
+            <span class="amount">320</span>
+            <span class="percent">4.1$+</span>
+        </div>
+    </main>
+
+    <script src="app.js" ></script>
 </body>
+
 </html>
