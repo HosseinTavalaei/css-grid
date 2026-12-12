@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CSS Grid</title>
+</head>
+
+<body>
+    <nav id="sidebar">
+        <ul>
+            <li>
+                <span class="logo">css grid</span>
+                <button onclick="toggleSidebar()" id="toggle-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#double-arrow-left"></use>
+                    </svg>
+                </button>
+            </li>
+            <li>
+                <a href="index.html">
+                    <svg class="icon">
+                        <use href="icons.svg#dashboard"></use>
+                    </svg>
+                    <span>Dashboard</span>
+
+                </a>
+            </li>
+            <li class="active">
+                <a href="product.html">
+                    <svg class="icon">
+                        <use href="icons.svg#deployed-code"></use>
+                    </svg>
+                    <span>Products</span>
+                </a>
+            </li>
+            <li>
+                <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#create-new-folder"></use>
+                    </svg>
+                    <span>Create</span>
+                    <svg class="icon">
+                        <use href="icons.svg#arrow-down"></use>
+                    </svg>
+                </button>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">Folder</a></li>
+                        <li><a href="#">Document</a></li>
+                        <li><a href="#">Project</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                    <svg class="icon">
+                        <use href="icons.svg#checklist"></use>
+                    </svg>
+                    <span>Todo-list</span>
+                    <svg class="icon">
+                        <use href="icons.svg#arrow-down"></use>
+                    </svg>
+                </button>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">Work</a></li>
+                        <li><a href="#">Private</a></li>
+                        <li><a href="#">Coding</a></li>
+                        <li><a href="#">Gardening</a></li>
+                        <li><a href="#">School</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+
+    </nav>
+    <main id="products">
+        <section class="header">
+            <h1>Products</h1>
+            <div class="spacer"></div>
+            <button class="btn add-btn">
+                <span>Add Product</span>
+                <svg class="icon">
+                    <use href="icons.svg#add"></use>
+                </svg>
+            </button>
+        </section>
+
+        <section class="content">
+            <div class="filters">
+                <div class="filters-card">
+                    <h2>filters</h2>
+                    <div class="divider"></div>
+                    <span>Categories</span>
+                    <div class="filter-item"><input type="checkbox" id="electronics"><label
+                            for="electronics">Electronics</label></div>
+                    <div class="filter-item"><input type="checkbox" id="clothing"><label for="clothing">Clothing</label>
+                    </div>
+                    <div class="filter-item"><input type="checkbox" id="accessories"><label
+                            for="accessories">Accessories</label></div>
+                    <div class="divider"></div>
+                    <span>Stock status</span>
+                    <div class="filter-item"><input type="checkbox" id="in-stock"><label for="in-stock">In stock</label>
+                    </div>
+                    <div class="filter-item"><input type="checkbox" id="out-of-stock"><label for="out-of-stock">Out of
+                            stock</label></div>
+                </div>
+            </div>
+            <div class="products-container">
+                <div class="product-card">
+                    <img src="./images/-Mobile.webp" alt="test">
+                    <span class="product-title">Watch</span>
+                    <span class="product-price">150$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+                <div class="product-card">
+                    <img src="./images/keyboard.jpg" alt="test">
+                    <span class="product-title">Keyboard</span>
+                    <span class="product-price">120$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+                <div class="product-card">
+                    <img src="./images/headphones.jpg" alt="test">
+                    <span class="product-title">Headphones</span>
+                    <span class="product-price">89$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+                <div class="product-card">
+                    <img src="./images/backpack.jpg" alt="test">
+                    <span class="product-title">Backpack</span>
+                    <span class="product-price">65$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+                <div class="product-card">
+                    <img src="./images/mouse.jpg" alt="test">
+                    <span class="product-title">Mouse</span>
+                    <span class="product-price">49$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+                <div class="product-card">
+                    <img src="./images/monitor.jpg" alt="test">
+                    <span class="product-title">Monitor</span>
+                    <span class="product-price">290$</span>
+                    <span class="inventory">In stock</span>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
