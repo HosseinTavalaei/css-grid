@@ -217,20 +217,20 @@ main .statistic-container .statistic-card {
 /* Products page */
 #products {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: max-content  1fr;
 }
 
 
 #products .header {
   display: grid;
-  grid-template-columns: max-content 1fr max-content;
+  grid-template-columns: 1fr max-content;
   align-items: center;
 }
 
 #products .content {
     display: grid;
-    grid-template-columns: fit-content(240px) 1fr;
+    grid-template-columns: fit-content(240px) minmax(0, 1fr);
     gap: 1rem;
 }
 
@@ -240,33 +240,31 @@ main .statistic-container .statistic-card {
     gap: 1rem;
 }
 
-#products .content .filters {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
-}
-
-#products .content .filters .filters-card {
+#products .content .filters-card {
     padding: 1em;
     border-radius: 1em;
     background-color: var(--card-clr);
     color: var(--text-clr);
+    position: sticky;
+    top: 0;
+    align-self: start;
 }
 
-#products .content .filters .filter-item{
+#products .content .filters-card .filter-item{
   display: flex;
   align-items: center;
   gap: .5em;
   padding: .2em 0;
 }
 
-/* #products .content .products-container .product-card{
-  display: flex;
+#products .content .products-container .product-card{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto minmax(max-content, min-content) max-content max-content;
   border-radius: 1em;
-  flex-direction: column;
   padding: 1em;
   background-color: var(--card-clr);
-  gap: 0.5em;
+  gap: 0.5em 1.5em;
 
   img{
     width: 100%;
@@ -274,21 +272,14 @@ main .statistic-container .statistic-card {
     object-fit: contain;
     border-radius: 1em;
   }
-} */
 
-#products .content .products-container .product-card{
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: minmax(0, 1fr) repeat(3, min-content);
-  border-radius: 1em;
-  padding: 1em;
-  background-color: var(--card-clr);
-  gap: 0.5em;
+  .product-title{
+    overflow-wrap: anywhere;
+  }
 
-  img{
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
-    border-radius: 1em;
+  .inventory{
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    gap: .5em;
   }
 }
