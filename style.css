@@ -42,10 +42,6 @@ input[type = "checkbox"]{
   fill: currentColor;
 }
 
-.spacer {
-  flex-grow: 1;
-}
-
 .divider {
     height: 1px;
     background-color: var(--text-clr);
@@ -260,7 +256,7 @@ main .statistic-container .statistic-card {
 #products .content .products-container .product-card{
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: auto minmax(max-content, min-content) max-content max-content;
+  grid-template-rows: auto minmax(1.5rem, 1fr) max-content max-content;
   border-radius: 1em;
   padding: 1em;
   background-color: var(--card-clr);
