@@ -323,7 +323,9 @@ main .statistic-container .statistic-card {
   color: var(--text-clr);
   border-radius: 0.5em;
   padding: 0.5em;
+  transition: 150ms ease;
   input {
+    min-width: 150px;
     background: none;
     flex: 1;
     border: none;
@@ -336,6 +338,10 @@ main .statistic-container .statistic-card {
   input::placeholder {
     color: var(--text-clr);
   }
+}
+
+#products .searchbar .search-input-container:focus-within{
+  border: 1px solid var(--accent-clr);
 }
 
 #products .searchbar select {
@@ -420,10 +426,11 @@ main .statistic-container .statistic-card {
 }
 
 #products .paginator-btn-container {
-  flex: 1;
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
   .btn {
     color: var(--text-clr);
     border: 1px solid var(--line-clr);
@@ -449,8 +456,8 @@ main .statistic-container .statistic-card {
 
 #products .paginator-total-container {
   display: flex;
+  flex: 1;
   align-items: center;
   gap: 0.3em;
-  justify-content: flex-end;
   color: var(--text-clr);
 }
