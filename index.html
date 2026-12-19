@@ -120,32 +120,126 @@
             <div class="sales-overview card">
                 <h4>sales overview</h4>
                 <div class="chart">
-
+                    <canvas id="salesChart"></canvas>
                 </div>
             </div>
 
             <div class="card order-status">
                 <h4>order status</h4>
                 <div class="circular-chart">
-                    
+                    <canvas id="ordersChart"></canvas>
                 </div>
             </div>
-            
-            <div class="card top-products">top products</div>
-            
-            <div class="card pending-orders">pending orders</div>
-            
-            <div class="card complete-orders"> complete orders</div>
 
-            <div class="card recent-orders"></div>
+            <div class="card top-products">
+                <h4>top products</h4>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>headphones</span><span>85</span>
+                    </div>
+                    <progress value="85" max="100"></progress>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>keyboards</span><span>64</span>
+                    </div>
+                    <progress value="64" max="100"></progress>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>monitor</span><span>48</span>
+                    </div>
+                    <progress value="48" max="100"></progress>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>mouse</span><span>32</span>
+                    </div>
+                    <progress value="32" max="100"></progress>
+                </div>
+            </div>
 
-            <div class="card footer"></div>
+            <div class="card pending-orders">
+                <h4>Pending Orders</h4>
+
+                <h3>42</h3>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>Awaiting processing</span>
+                    </div>
+                    <progress value="42" max="200"></progress>
+                </div>
+            </div>
+
+            <div class="card complete-orders">
+                <h4>Complete Orders</h4>
+
+                <h3>1238</h3>
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>successfully delivered</span>
+                    </div>
+                    <progress value="90" max="100"></progress>
+                </div>
+            </div>
+
+            <div class="card recent-orders">
+                <h4>Recent Orders</h4>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1024</td>
+                            <td>John Smith</td>
+                            <td>$150</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>#1025</td>
+                            <td>Alex Brown</td>
+                            <td>$89</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>#1026</td>
+                            <td>Sarah Wilson</td>
+                            <td>$290</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>#1027</td>
+                            <td>David Clark</td>
+                            <td>$120</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>#1028</td>
+                            <td>Emma Davis</td>
+                            <td>$65</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+            <div class="card footer">
+                Dashboard 2026
+            </div>
 
         </div>
 
 
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="app.js"></script>
 </body>
 
